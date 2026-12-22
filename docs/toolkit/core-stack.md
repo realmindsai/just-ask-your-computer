@@ -110,8 +110,10 @@ uv python install 3.12
 ```
 
 ```bash
-uv --version
+uv run --python 3.12 python --version
 ```
+
+You should see a version number like `Python 3.12.x`.
 
 ---
 
